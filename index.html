@@ -1,1 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Website</title>
+  <style>
+    body { background:#0f172a; color:white; font-family: Arial; }
+    .box { max-width:600px; margin:auto; padding:20px; }
+    input { width:80%; padding:10px; }
+    button { padding:10px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Welcome to My Website</h1>
+    <p>This is my real website on the internet.</p>
 
+    <div id="chat"></div>
+    <input id="msg" placeholder="Type something">
+    <button onclick="send()">Send</button>
+  </div>
+
+<script>
+function send(){
+  let m = document.getElementById("msg").value;
+  let div = document.createElement("div");
+  div.textContent = m;
+  document.getElementById("chat").appendChild(div);
+  document.getElementById("msg").value="";
+}
+</script>
+</body>
+</html>
